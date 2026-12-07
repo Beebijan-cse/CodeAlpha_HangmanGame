@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hangman Challenge | CodeAlpha</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <div class="game-label">CODEALPHA PROJECT 01</div>
+
+            <h1>HANGMAN <span>CHALLENGE</span></h1>
+
+            <p>Think smart. Guess the word. Save the stickman!</p>
+        </header>
+
+        <main>
+
+            <!-- Game Statistics -->
+            <section class="game-info">
+
+                <div class="info-box">
+                    <span>ATTEMPTS LEFT</span>
+                    <p id="attemptsLeft">6</p>
+                </div>
+
+                <div class="info-box">
+                    <span>WRONG GUESSES</span>
+                    <p id="wrongGuesses">0</p>
+                </div>
+
+            </section>
+
+            <!-- Hangman Drawing -->
+            <section class="hangman-section">
+
+                <div class="section-heading">
+                    <span class="heading-dot"></span>
+                    <h2>HANGMAN STATUS</h2>
+                </div>
+
+                <svg id="hangmanDrawing"
+                     viewBox="0 0 240 230"
+                     class="hangman-drawing">
+
+                    <!-- Gallows -->
+                    <line class="gallows" x1="25" y1="210" x2="155" y2="210"/>
+                    <line class="gallows" x1="65" y1="210" x2="65" y2="20"/>
+                    <line class="gallows" x1="65" y1="20" x2="165" y2="20"/>
+                    <line class="gallows" x1="165" y1="20" x2="165" y2="45"/>
+
+                    <!-- Head -->
+                    <circle id="head" class="body-part"
+                            cx="165" cy="65" r="20"/>
+
+                    <!-- Body -->
+                    <line id="body" class="body-part"
+                          x1="165" y1="85" x2="165" y2="140"/>
+
+                    <!-- Left Arm -->
+                    <line id="leftArm" class="body-part"
+                          x1="165" y1="100" x2="130" y2="125"/>
+
+                    <!-- Right Arm -->
+                    <line id="rightArm" class="body-part"
+                          x1="165" y1="100" x2="200" y2="125"/>
+
+                    <!-- Left Leg -->
+                    <line id="leftLeg" class="body-part"
+                          x1="165" y1="140" x2="135" y2="175"/>
+
+                    <!-- Right Leg -->
+                    <line id="rightLeg" class="body-part"
+                          x1="165" y1="140" x2="195" y2="175"/>
+
+                </svg>
+
+                <p class="drawing-caption" id="drawingCaption">
+                    The game begins. Keep the stickman safe!
+                </p>
+
+            </section>
+
+            <!-- Hidden Word -->
+            <section class="word-section">
+
+                <h2>GUESS THE HIDDEN WORD</h2>
+
+                <div id="wordDisplay" class="word-display">
+                    _ _ _ _ _ _
+                </div>
+
+            </section>
+
+            <!-- Game Message -->
+            <section class="message-section">
+                <p id="message">
+                    Choose a letter to start the game!
+                </p>
+            </section>
+
+            <!-- Guessed Letters -->
+            <section class="guesses-section">
+
+                <h3>YOUR GUESSES</h3>
+
+                <p id="guessedLetters">None</p>
+
+            </section>
+
+            <!-- Alphabet Keyboard -->
+            <section class="keyboard-section">
+
+                <h3>SELECT A LETTER</h3>
+
+                <div id="keyboard" class="keyboard">
+                </div>
+
+            </section>
+
+            <!-- New Game -->
+            <button id="newGameBtn" class="new-game-btn">
+                ↻ &nbsp; NEW GAME
+            </button>
+
+        </main>
+
+        <footer>
+            <p>Built with HTML, CSS, JavaScript & Python</p>
+            <p>CodeAlpha Python Programming Internship</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
