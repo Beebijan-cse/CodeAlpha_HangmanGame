@@ -1,9 +1,5 @@
 
 import random
-
-# CodeAlpha Python Programming Internship
-# Project 1: Hangman Game
-
 # List of predefined words
 words = ["PYTHON", "CODING", "COMPUTER", "PROGRAM", "SOFTWARE"]
 
